@@ -54,7 +54,15 @@ python -m src.train --model resnet18 --dataset moles
 ```
 
 `--model` is one of `mlp`, `cnn` or `resnet18`; `--dataset` is `moles` or `faces`.
-See [data/README.md](data/README.md) for where to get the data and the expected layout.
+
+**Data** (not included): the experiments used course-provided, downscaled versions of
+[HAM10000](https://doi.org/10.7910/DVN/DBW86T) (skin lesions) and
+[RAF-DB](http://www.whdeng.cn/RAF/model1.html) (basic emotions). Expected layout:
+
+```
+data/moles/{train,test}.csv   columns: imagine (file name), diagnostic (class code); images in data/moles/{train,test}/
+data/faces/{train,val}.csv    columns: path (relative to data/faces/), label (1-7)
+```
 
 ---
 

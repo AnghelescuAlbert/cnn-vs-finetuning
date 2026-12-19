@@ -1,5 +1,4 @@
-data/*
-!data/README.md
+data/
 results/
 *.pt
 *.csv
